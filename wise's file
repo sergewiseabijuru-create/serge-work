@@ -1,0 +1,16 @@
+START
+DECLARE n, i, isprime
+FOR n :arrow-left: 2 TO 100
+  SET isprime:arrow-left: TRUE
+    FOR i :arrow-left: 2 TO n-1
+      IF n MOD i = 0 THEN
+        SET isprime :arrow-left: FALSE
+      EXIT FOR
+   END IF
+  END FOR
+  IF isprime = TRUE THEN
+OUTPUT n
+END IF
+END FOR
+END
+      
